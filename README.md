@@ -1,7 +1,7 @@
 # Lucas Storck
 
-- Information Systems student (7/8) at Universidade LaSalle
-- Backend Development Intern at Niterói City Hall (Prefeitura de Niterói)
+- Estudante de Sistemas de Informação na Universidade La Salle do Rio de Janeiro
+- Estagiário de Desenvolvimento Backend na Prefeitura de Niterói
 
 ##
 
