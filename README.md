@@ -1,6 +1,6 @@
 # Lucas Storck
 
-- Estudante de Sistemas de Informação na Universidade La Salle do Rio de Janeiro
+- Estudante de Sistemas de Informação no Centro Universitário La Salle do Rio de Janeiro
 - Estagiário de Desenvolvimento Backend na Prefeitura de Niterói
 
 ##
